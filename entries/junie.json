@@ -1,0 +1,27 @@
+{
+  "id": "junie",
+  "displayName": "Junie",
+  "description": "Adds JetBrains Junie CLI to bb as an ACP coding-agent provider.",
+  "icon": {
+    "url": "./icons/junie-d39ee9a5.svg"
+  },
+  "tags": [
+    "junie",
+    "jetbrains",
+    "provider",
+    "agents",
+    "acp"
+  ],
+  "author": {
+    "name": "junie-agent",
+    "github": "junie-agent",
+    "url": "https://github.com/junie-agent"
+  },
+  "category": "agents-and-providers",
+  "source": {
+    "git": {
+      "url": "https://github.com/junie-agent/bb-plugin-junie-acp.git",
+      "range": "^0.1.0"
+    }
+  }
+}
